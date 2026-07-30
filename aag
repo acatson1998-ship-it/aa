@@ -257,4 +257,17 @@ Long Beach State, Beach, LBSU, Mountain West, #000000, #FFD700, 48, CA, CA.NV.AZ
 
 Eastern Washington, Eagles, EWU, Big Sky, #CC0000, #000000, 46, WA, WA.OR.ID.CA.AZ;
 Idaho, Vandals, IDAHO, Big Sky, #003366, #FFD700, 44, ID, ID.WA.OR.MT.UT;
-Idaho State, Bengals
+Idaho State, Bengals, ISU, Big Sky, #800000, #FFD700, 42, ID, ID.WA.OR.MT.UT;
+Montana, Grizzlies, MONT, Big Sky, #0033A0, #FFD700, 51, MT, MT.WA.ID.WY.OR;
+Montana State, Bobcats, MSU, Big Sky, #003366, #FFD700, 49, MT, MT.WA.ID.WY.OR;
+Northern Arizona, Lumberjacks, NAU, Big Sky, #0033A0, #FFD700, 45, AZ, AZ.CA.TX.NV.CO;
+Northern Colorado, Bears, UNCO, Big Sky, #003366, #FFD700, 44, CO, CO.TX.CA.AZ.UT;
+Portland, Pilots, POR, Big Sky, #0033A0, #FFFFFF, 43, OR, OR.CA.WA.AZ.NV;
+Portland State, Vikings, PSU, Big Sky, #003366, #FFFFFF, 42, OR, OR.CA.WA.AZ.NV;
+Weber State, Wildcats, WEB, Big Sky, #663399, #FFFFFF, 47, UT, UT.CA.AZ.TX.CO;
+Seattle, Redhawks, SEA, Big Sky, #CC0033, #0033A0, 45, WA, WA.CA.OR.AZ.TX;
+North Dakota, Fighting Hawks, UND, Big Sky, #006633, #FFFFFF, 43, ND, ND.MN.SD.MT.IA;
+North Dakota State, Bison, NDSU, Big Sky, #003DA0, #FFD700, 44, ND, ND.MN.SD.MT.IA;
+South Dakota, Coyotes, USD, Big Sky, #CC0000, #FFFFFF, 42, SD, SD.IA.MN.NE.ND;
+South Dakota State, Jackrabbits, SDSU, Big Sky, #0033A0, #FFD700, 43, SD, SD.IA.MN.NE.ND;
+UC Santa Barbara, Gauchos, UCSB, Big Sky, #003366, #FFD700, 48, CA, CA.NV.AZ.OR.WA;
